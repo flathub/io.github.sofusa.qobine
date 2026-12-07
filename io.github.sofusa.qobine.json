@@ -42,7 +42,7 @@
         {
           "type": "git",
           "url": "https://github.com/sofusa/qobine.git",
-          "commit": "7b4b51b6d588f6cc941d6250ef230b8a69d55248"
+          "commit": "7bc56054c6e4278bd528e952c80d77c273d63226"
         },
         "cargo-sources.json"
       ]
